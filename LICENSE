@@ -1,0 +1,54 @@
+# Myanmar Typing — Proprietary License
+
+**Copyright (c) 2026 MyanmarDeveloperSpace. All rights reserved.**
+
+**Owner:** MyanmarDeveloperSpace — https://github.com/MyanmarDeveloperSpace  
+**Project:** Myanmar Typing — https://github.com/MyanmarDeveloperSpace/MyanmarTyping
+
+## 1. Ownership
+
+All original work in this repository — including source code, interface design, documentation, lesson content, generated word data, scripts, graphics, and the compiled web application — is owned exclusively by **MyanmarDeveloperSpace** ("the Organization"). Nothing in this license grants ownership of any part of the project.
+
+## 2. Limited Permission to Use
+
+The Organization grants you a limited, non-exclusive, revocable permission to **access and use the publicly hosted application** at https://myanmartypings.vercel.app/ for personal, non-commercial typing practice and learning.
+
+This permission does **not** include the right to copy, clone, download, or obtain a copy of the repository or its contents.
+
+## 3. Copying and Cloning Are Not Allowed
+
+Without **prior written permission** from MyanmarDeveloperSpace, you may **not**:
+
+- clone, fork, download, mirror, or otherwise obtain a copy of this repository;
+- copy, reproduce, or redistribute the source code, documentation, design, lesson content, word data, or any substantial part of them, in any form or medium;
+- modify, adapt, translate, decompile, or create derivative works based on the project;
+- publish, host, sublicense, sell, rent, or commercially exploit the project or any copy of it;
+- remove, obscure, or alter any copyright, ownership, or license notice.
+
+This project is **not open source**. No rights are granted except the limited use described in Section 2.
+
+## 4. Permission Requests and Contributions
+
+To request written permission for reuse, or to propose a code contribution, contact the Organization through its GitHub profile: https://github.com/MyanmarDeveloperSpace.
+
+Bug reports, feedback, and lesson corrections are welcome via Issues and Discussions. Code contributions are accepted only when explicitly approved in writing by the Organization.
+
+## 5. Third-Party Materials
+
+Third-party dependencies, fonts, and reference assets remain subject to their own licenses (including `myanmar-word/LICENSE`, the `.license` files under `godot-original/Assets/`, and the licenses of bundled open-source packages such as Next.js, React, and Tailwind CSS). This license applies only to original material owned by MyanmarDeveloperSpace and does not override those separate licenses.
+
+## 6. No Trademark Rights
+
+This license grants no right to use the MyanmarDeveloperSpace name, logo, or trademarks.
+
+## 7. No Warranty and Limitation of Liability
+
+The project is provided "AS IS", without warranty of any kind, express or implied. To the fullest extent permitted by law, MyanmarDeveloperSpace is not liable for any damages arising from your use of or inability to use the project.
+
+## 8. Governing Law
+
+This license is governed by the laws of Myanmar, without regard to conflict-of-law rules.
+
+---
+
+© 2026 MyanmarDeveloperSpace. All rights reserved.

@@ -4,13 +4,13 @@
 
 **မြန်မာ ယူနီကုဒ် စာရိုက်လေ့ကျင့်ရေး** — learn, practice, and track your Myanmar Unicode typing in the browser.
 
-An open, community-driven typing tutor maintained by **[MyanmarDeveloperSpace](https://github.com/MyanmarDeveloperSpace)**.
+A typing tutor maintained by **[MyanmarDeveloperSpace](https://github.com/MyanmarDeveloperSpace)**.
 
 🌐 **Live:** https://myanmartypings.vercel.app/  
 🐙 **Organization:** https://github.com/MyanmarDeveloperSpace  
 📦 **Repository:** https://github.com/MyanmarDeveloperSpace/MyanmarTyping
 
-[Features](#features) · [Getting Started](#getting-started) · [How to Use](#how-to-use) · [PWA](#install-as-an-app-pwa) · [Contributing](#contributing) · [Community](#community)
+[Features](#features) · [Getting Started](#getting-started) · [How to Use](#how-to-use) · [PWA](#install-as-an-app-pwa) · [Feedback](#feedback-and-permission-requests) · [License](#credits--license)
 
 </div>
 
@@ -20,7 +20,7 @@ An open, community-driven typing tutor maintained by **[MyanmarDeveloperSpace](h
 
 Myanmar Typing helps learners build accurate Myanmar Unicode typing habits using a regular English-layout keyboard — no special Myanmar keyboard installation required. Lessons, real dictionary words, on-screen key hints, and local progress tracking make it useful for both first-time learners and people improving their speed.
 
-The project is hosted by **MyanmarDeveloperSpace**, a Myanmar-based developer organization. Learners, educators, designers, and developers are welcome to use it, report issues, and contribute improvements.
+The project is owned and maintained by **MyanmarDeveloperSpace**, a Myanmar-based developer organization. Learners are welcome to use the hosted app and share feedback. Copying or cloning the repository is not permitted; see [LICENSE](LICENSE) for details.
 
 ## ✨ Features
 
@@ -51,8 +51,11 @@ The project is hosted by **MyanmarDeveloperSpace**, a Myanmar-based developer or
 
 ### Setup
 
+> **Note:** This repository is proprietary — cloning, copying, or redistributing the source is not allowed without prior written permission from MyanmarDeveloperSpace. See [LICENSE](LICENSE). To use the app, open the [live site](https://myanmartypings.vercel.app/).
+
+With written permission and an authorized local copy of the project:
+
 ```bash
-git clone https://github.com/MyanmarDeveloperSpace/MyanmarTyping.git
 cd MyanmarTyping
 npm install
 ```
@@ -134,27 +137,17 @@ The interface follows the editorial **Diagram Design** system: paper/ink surface
 ├── myanmar-word/           # MyanmarWords research data (source for word modes)
 ├── godot-original/         # original Godot project (reference)
 ├── DESIGN.md
+├── LICENSE
 ├── package.json
 └── README.md
 ```
 
-## 🤝 Contributing
+## 🤝 Feedback and Permission Requests
 
-Contributions from the community are welcome — whether you are fixing a typo in a lesson, improving keyboard mappings, adding word data, polishing the UI, or writing documentation.
+- **Issues** — report bugs, inaccurate lessons or words, and propose features: https://github.com/MyanmarDeveloperSpace/MyanmarTyping/issues
+- **Discussions** — ask questions and share ideas: https://github.com/MyanmarDeveloperSpace/discussions
 
-1. Fork the repository and create a branch from `main`.
-2. Install dependencies with `npm install`.
-3. Make your change and verify it with `npm run lint` and `npm run build`.
-4. If you changed source word data under `myanmar-word/json-files`, run `npm run generate:words` and commit the regenerated data.
-5. Open a pull request against `main` with a short description of the change.
-
-Good places to start:
-
-- **Issues** — report bugs, inaccurate lessons/words, or propose features.
-- **Discussions** — ask questions, share ideas, or coordinate larger changes.
-- **Accessibility & localisation** — keyboard navigation, screen-reader labels, Myanmar copy.
-
-Please keep pull requests focused and respectful of the design tokens documented in [DESIGN.md](DESIGN.md).
+Copying, cloning, forking, or redistributing this repository is **not allowed** without prior written permission from MyanmarDeveloperSpace. Code contributions and reuse requests must be approved in writing through the organization's GitHub profile: https://github.com/MyanmarDeveloperSpace.
 
 ## 🌱 Community
 
@@ -167,8 +160,8 @@ Please keep pull requests focused and respectful of the design tokens documented
 
 ## 📄 Credits & License
 
+- **Application code and original content:** © 2026 [MyanmarDeveloperSpace](https://github.com/MyanmarDeveloperSpace). All rights reserved. Licensed under the [Proprietary License](LICENSE) — **copying, cloning, forking, redistribution, and derivative works are not permitted** without prior written permission from the organization. This project is not open source.
 - Myanmar word data and reference material: `myanmar-word/` (see `myanmar-word/LICENSE`).
 - Bundled fonts and third-party assets: `public/fonts/` and `godot-original/Assets/` (see the adjacent `.license` files).
 - UI design system derived from the Diagram Design skill (MIT); see [DESIGN.md](DESIGN.md).
 - Original Godot reference implementation preserved in `godot-original/`.
-- A repository-wide license for the application code has not been published yet; please check with the organization before redistribution.
